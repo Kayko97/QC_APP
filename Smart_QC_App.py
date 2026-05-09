@@ -41,7 +41,7 @@ if uploaded_file:
     fig.add_hline(y=ucl, line_dash="dot", line_color="red", annotation_text="UCL")
     fig.add_hline(y=lcl, line_dash="dot", line_color="red", annotation_text="LCL")
 
-    st.plotly_chart(fig, use_container_送width=True)
+    st.plotly_chart(fig, use_container_width=True)
 
     # 4. AI Root Cause Analysis (Simulation)
     st.write("---")
